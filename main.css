@@ -130,7 +130,7 @@
   
   /* PLAYLIST */
   .playlist {
-    margin-top: 408px;
+    margin-top: 450px;
     padding: 12px;
   }
   
@@ -186,4 +186,30 @@
     color: #999;
     font-size: 18px;
   }
+  .audio-volume{
+    /* background-color: red; */
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  #volumeSlider{
+    width: 100%;
+    -webkit-appearance: none;
+    height: 6px;
+    background: #d3d3d3;
+    outline: none;
+    opacity: 0.7;
+    -webkit-transition: 0.2s;
+    transition: opacity 0.2s;
+  }
   
+  #volumeSlider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 15px;
+    height: 10px;
+    border-radius: 20px;
+    background-color: var(--primary-color);
+    cursor: pointer;
+  }

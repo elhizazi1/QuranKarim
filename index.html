@@ -55,9 +55,9 @@
             <i class="fas fa-random"></i>
           </div>
         </div>
-
+        <div class="audio-volume"><input id="volumeSlider" type="range"  min="0" max="1" step="0.01" value="1"></div>
         <input id="progress" class="progress" type="range" step="1" value="0" min="0" max="100" />
-
+        
         <audio id="audio" src=""></audio>
       </div>
 
@@ -1146,6 +1146,15 @@
           repeatBtn.classList.toggle("active", this.isRepeat);
         },
       };
+       // Here we get the audio element and assign it to the 'audioo' variable
+       const audioo = document.getElementById('audio');
+       // Here we get the volume slider input element by its ID 'volumeSlider'
+       const volumeSlider = document.getElementById('volumeSlider');
+       // Adding an event listener to check if the slider value changes
+       volumeSlider.addEventListener('input', function() {
+       // Here we access the audio element's 'volume' property and set it to the slider's value
+       audioo.volume = volumeSlider.value; 
+          });
       app.start();
     </script>
 	 
